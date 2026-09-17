@@ -1,0 +1,5 @@
+resource_group_name  = "finomics-focusdemo-rg"
+location             = "eastus"
+storage_account_name = "focusmodulereport"
+container_name       = "curcontainer"
+app_client_id        = "app-clien-id"
